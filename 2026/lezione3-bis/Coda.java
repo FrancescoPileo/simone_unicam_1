@@ -1,5 +1,3 @@
-package 2026.lezione3-bis;
-
 public class Coda {
     /**
      - Definire la classe Coda che permette di inserire oggetti di tipo Visita.
@@ -119,8 +117,8 @@ public class Coda {
             }
         }
 
-        if (posizioneTrovato = -1) {
-            return false
+        if (posizioneTrovato == -1) {
+            return false;
         }
 
         for(int i = posizioneTrovato; i < this.prenotazioni - 1; i++){
